@@ -420,10 +420,11 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
           if n < len(phrase.notes) - 1: defaults_function(note, phrase.notes[n + 1])
 
   # create piece practise bracket
-  start = piece.sections[0].phrases[0].start
-  stop = piece.sections[-1].phrases[-1].stop
   piece_num = str(piece.number).zfill(4)
-  make_brackets(piece, start, stop, outputdir, f"{PIECES_DIR}/00.{piece_num}.{piece.name}")
+  if len(piece.sections) > 1:
+    start = piece.sections[0].phrases[0].start
+    stop = piece.sections[-1].phrases[-1].stop
+    make_brackets(piece, start, stop, outputdir, f"{PIECES_DIR}/00.{piece_num}.{piece.name}")
 
   # process sections
   for i in range(len(piece.sections)):
@@ -454,13 +455,14 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
               f"{PHRASES_DIR}/00.{piece_num}{section_num}{phrase_num}.{phrase.label}")
 
   # make backing track
-  make_audio_bracket(piece,
-      start = piece.sections[0].phrases[0].start,
-      stop = piece.sections[-1].phrases[-1].stop,
-      outfile = f"{outputdir}/{BACKING_DIR}/00.{piece_num}.{piece.name}.mp3",
-      clicks = not has_intro(piece),
-      speeds = [piece.speed],
-      album = f"jam.{piece.instrument}")
+  if not piece.etude:
+    make_audio_bracket(piece,
+        start = piece.sections[0].phrases[0].start,
+        stop = piece.sections[-1].phrases[-1].stop,
+        outfile = f"{outputdir}/{BACKING_DIR}/00.{piece_num}.{piece.name}.mp3",
+        clicks = not has_intro(piece),
+        speeds = [piece.speed],
+        album = f"jam.{piece.instrument}")
 
 def shift_rhythm(rhythm):
   "shift a rhythm pattern to start on the first beat"
