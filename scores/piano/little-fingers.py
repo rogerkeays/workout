@@ -219,7 +219,7 @@ piano_lf(27, "home-on-the-range", 3, 60, "45", [
   section("V", "home", [
     phrase(638.72, "home"),                # home, home on the range
     phrase(644.20, "the-deer"),            # the deer and the antelope play
-    repeat(650.44, "seldom"),                # where seldom is heard a discouraging word
+    repeat(650.44, "home"),                # where seldom is heard a discouraging word
     repeat(656.64, "skies", 661.85)        # and skies are not cloudy all day
   ])
 ])
