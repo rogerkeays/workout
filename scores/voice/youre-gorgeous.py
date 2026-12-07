@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(2022, "youre-gorgeous", "NFhclaf8wlY", 4, 123, "", [
+voice(52, "youre-gorgeous", "NFhclaf8wlY", 4, 123, "", [ # 2
   section("I", "street", [
     phrase(0.92, "spelling")  # Y o u r e g o r g e o u s
   ]),

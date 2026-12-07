@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(1003, "morning-has-broken", "jwI1j2DyRJc", 4, 130, "?", [ # isla-bastimento
+voice(3, "morning-has-broken", "jwI1j2DyRJc", 4, 130, "?", [ # 1 isla-bastimento
   section("I", "tent", [
     phrase(0.17, "I1", skip=True)
   ]),

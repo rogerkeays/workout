@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(1009, "promesa", "8SB431YbGcU", 4, 105, "", [
+voice(36, "promesa", "8SB431YbGcU", 4, 105, "", [ # 1
   section("I", "intro", [
     phrase(1.49, "intro", skip=True),
   ]),

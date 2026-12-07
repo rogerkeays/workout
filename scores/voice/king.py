@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(2002, "king", "KwXNHdfjh30", 4, 62.5, "49", [ # fridays
+voice(49, "king", "KwXNHdfjh30", 4, 62.5, "49", [ # 2 fridays
 
   # club
   section("V", "club-bar", [
