@@ -2,7 +2,7 @@
 
 violin(3070, "all-of-me", "450p7goxZqg", 4, 126, "48", [ # wedding-reception
   section("I", "intro", [
-    phrase(1.52, "intro", skip=True)
+    phrase(1.55, "intro", skip=True)
   ]),
   section("V", "art-desk", [
     phrase(17.51, "mouth", violin_notes("""
@@ -354,7 +354,7 @@ violin(3070, "all-of-me", "450p7goxZqg", 4, 126, "48", [ # wedding-reception
     repeat(164.37, "curves") # imperfections
   ]),
   section("CB", "sepulchre", [
-    repeat(169.05, "give-your"),
+    repeat(168.05, "give-your"),
     phrase(171.75, "give-my^", violin_notes("""
       u 4 L4== 21W2 6 i'll
       3 0 ==== 1==3 3 give
