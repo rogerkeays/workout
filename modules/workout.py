@@ -185,6 +185,7 @@ def make_audio_bracket(piece, start, stop, outfile, clicks=True, speeds=[], albu
       # concatenate the chunks
       os.system(f"""ffmpeg -nostdin -loglevel error -f concat -safe 0 -i "{concat}" \
                            -acodec copy -metadata album="{album}" "{outfile}" """)
+      print(f"wrote {outfile}")
 
 def make_audio_intro(meter, tempo, outfile, clicks=True):
   if clicks:
@@ -341,6 +342,7 @@ def make_video_bracket(piece, start, stop, outfile, clicks=True, speeds=[]):
       # concatenate the chunks: re-encodes for buggy video players
       os.system(f"""ffmpeg -nostdin -loglevel error -f concat -safe 0 -i "{concat}" \
                            -r {VIDEO_FPS} -vcodec {VIDEO_CODEC} -acodec {AUDIO_CODEC} "{outfile}" """)
+      print(f"wrote {outfile}")
 
 def make_video_intro(meter, tempo, infile, outfile, clicks=True):
   video_frame = f"{outfile}.png"
