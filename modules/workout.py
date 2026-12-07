@@ -420,7 +420,7 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
           if n < len(phrase.notes) - 1: defaults_function(note, phrase.notes[n + 1])
 
   # create piece practise bracket
-  piece_num = str(piece.number).zfill(4)
+  piece_num = str(piece.number).zfill(3)
   if len(piece.sections) > 1:
     start = piece.sections[0].phrases[0].start
     stop = piece.sections[-1].phrases[-1].stop
@@ -459,7 +459,7 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
     make_audio_bracket(piece,
         start = piece.sections[0].phrases[0].start,
         stop = piece.sections[-1].phrases[-1].stop,
-        outfile = f"{outputdir}/{BACKING_DIR}/00.{piece_num}.{piece.name}.mp3",
+        outfile = f"{outputdir}/{BACKING_DIR}/{piece_num}.{piece.name}.mp3",
         clicks = not has_intro(piece),
         speeds = [piece.speed],
         album = f"jam.{piece.instrument}")
