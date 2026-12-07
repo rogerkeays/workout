@@ -4,15 +4,9 @@
 piano(30, "sleepy-john", "VslRvX0LRHg", 4, 73, "40", [
   section("A", "A", [
     phrase(0.96, "A1"),
-    phrase(4.23, "A1^"),
     phrase(7.73, "A2"),
-    phrase(11.35, "A2^")
-  ]),
-  section("B", "B", [
-    phrase(15.05, "B1"),
-    repeat(18.48, "B1"),
-    phrase(22.06, "B2"),
-    repeat(25.79, "B2", 29.80)
+    phrase(15.05, "A3"),
+    phrase(22.06, "A4", stop=29.80)
   ])
 ], speed=1.5)
 
