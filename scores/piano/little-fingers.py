@@ -50,7 +50,7 @@ piano_lf(7, "a-message", 4, 60, "40", [
   section("V", "door", [
     phrase(100.76, "knocking"),            # tap tap tap tap, someone's knocking : Mama mama Haka gawa
     phrase(105.25, "letter"),              # at my door to bring a letter : Vama mafa Jaka gawa
-    phrase(109.77, "ring"),                # tap tap tap tap, i wish they'd ring : Mama mama Haka gawa
+    repeat(109.77, "knocking"),            # tap tap tap tap, i wish they'd ring : (knocking)
     phrase(114.23, "bell", [], 118.79)     # our bell sounds much better : Faka gaga Mu mu
   ])
 ])
@@ -101,7 +101,7 @@ piano_lf(13, "air", 2, 60, "40", [
   section("V", "clouds", [
     phrase(223.57, "haydn"),               # papa Haydyn's dead and gone : MImi hini kimi ya
     phrase(227.29, "lingers"),             # but his mem'ry lingers on : FImi gimi gini ya
-    phrase(231.12, "bliss"),               # when his mood was one of bliss : MImi himi kimi ya
+    repeat(231.12, "haydn"),               # when his mood was one of bliss : (haydn)
     phrase(234.90, "tunes", [], 239.26)    # he wrote jolly tunes like this : FIgi giyi mihi ya
   ])
 ])
@@ -179,7 +179,7 @@ piano_lf(23, "the-long-trail", 3, 60, "40", [
   section("V", "rockies", [
     phrase(507.72, "hiking"),              # hiking the trails of the rockies
     phrase(514.56, "fun"),                 # lots of fun
-    phrase(521.36, "climbing"),            # climbing uphill very slowly
+    repeat(521.36, "hiking"),              # climbing uphill very slowly
     phrase(527.94, "down", [], 534.48)     # come down on the run
   ])
 ])
@@ -204,7 +204,7 @@ piano_lf(26, "vacation-time", 3, 60, "40", [
   section("V", "kooralbyn", [
     phrase(583.74, "waltzing"),            # i'm waltzing around in a merry mood
     phrase(590.37, "fun"),                 # i'm having a great deal of fun
-    phrase(596.99, "cloud"),               # there's never a cloud in the sky today
+    repeat(596.99, "waltzing"),            # there's never a cloud in the sky today
     phrase(601.91, "vacation", [], 610.42) # vacation has begun
   ])
 ])
@@ -213,7 +213,7 @@ piano_lf(27, "home-on-the-range", 3, 60, "45", [
   section("V", "range", [
     phrase(614.52, "give"),                # oh give me a home where the buffalo roam
     phrase(620.55, "where-deer"),          # where deer and antelope play
-    phrase(626.45, "seldom"),              # where seldom is heard a discouraging word
+    repeat(626.45, "give"),                # where seldom is heard a discouraging word
     phrase(632.44, "skies", [])            # and skies are not cloudy all day
   ]),
   section("V", "home", [
@@ -228,7 +228,7 @@ piano_lf(28, "the-juggler", 4, 60, "40", [
   section("V", "circus", [
     phrase(664.97, "juggler"),             # juggler, juggler, what's your name?
     phrase(670.92, "posters"),             # all the circus posters advertise your fame
-    phrase(676.65, "cup"),                 # if i tried to toss a cup
+    repeat(676.65, "juggler"),             # if i tried to toss a cup
     phrase(682.20, "pieces", [], 688.32)   # i would only have to pick the pieces up
   ])
 ])
