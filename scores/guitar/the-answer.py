@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-guitar(2001, "the-answer", "9A2KH0sRQUU", 4, 139, "44", [
+guitar(1, "the-answer", "9A2KH0sRQUU", 4, 139, "44", [ # 2 old-west
   section("I", "library", [
     phrase(1.12, "I1"),
     phrase(8.03, "I2")

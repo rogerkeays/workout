@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-guitar(2009, "what-youre-thinking", "nVl7g9b0oqk", 4, 158, "45", [ # lima-coast
+guitar(33, "what-youre-thinking", "nVl7g9b0oqk", 4, 158, "45", [ # 2 lima-coast
 
   # park
   section("I", "park", [

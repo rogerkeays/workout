@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-guitar(1026, "horse", "na47wMFfQCo", 4, 120, "44", [
+guitar(26, "horse", "na47wMFfQCo", 4, 120, "44", [ # 1 arabia
   section("I", "parade", [
     phrase(0.45, "A"),
     repeat(4.51, "A")
