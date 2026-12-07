@@ -5,7 +5,7 @@ piano(31, "santas-sleigh", "NtgEldOr8nU", 4, 60, "40", [
   section("A", "V1", [
     phrase(1.04, "A1"),
     phrase(4.94, "A2"),
-    repeat(9.22, "A1"),
+    phrase(9.22, "A3"),
     phrase(13.52, "A4", [], 17.57)
   ])
 ], speed=1.5)
