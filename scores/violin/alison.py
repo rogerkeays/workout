@@ -108,7 +108,7 @@ violin(3004, "into-the-kitchen", "ehIVE-JplZA", 4, 100, "37", [
       o = ==== ==== 5 one
       1 Z ==== 1=== 3 ."""
     )),
-    phrase(510.11, "sneak", violin_notes("""
+    phrase(509.92, "sneak", violin_notes("""
       1 9 D44= 10N0 3 sneak
       a = ==== ==== 5 in-
       2 = ==== ==== 3 to
