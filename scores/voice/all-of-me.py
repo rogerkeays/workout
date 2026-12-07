@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(3012, "all-of-me", "450p7goxZqg", 4, 126, "48", [ # wedding-reception
+voice(3048, "all-of-me", "450p7goxZqg", 4, 126, "48", [ # wedding-reception
   section("V", "art-desk", [
     phrase(17.51, "mouth", notes("""
       3 2 L4== what
@@ -351,7 +351,7 @@ voice(3012, "all-of-me", "450p7goxZqg", 4, 126, "48", [ # wedding-reception
     repeat(164.37, "imperfections")
   ]),
   section("CB", "sepulchre", [
-    repeat(169.05, "give-your"),
+    repeat(168.05, "give-your"),
     phrase(171.75, "give-my^", notes("""
       u 4 L4== i'll
       3 0 ==== give
