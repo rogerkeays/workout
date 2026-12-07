@@ -1,7 +1,7 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
 # john thompson grade 1
-piano(1043, "the-popcorn-man", "eM2_GNjcAvU", 4, 70, "47", [
+piano(43, "the-popcorn-man", "eM2_GNjcAvU", 4, 70, "47", [ # 1
   section("A", "A", [
     phrase(1.14, "A1"),
     phrase(4.13, "A2"),
@@ -20,6 +20,5 @@ piano(1043, "the-popcorn-man", "eM2_GNjcAvU", 4, 70, "47", [
     repeat(37.64, "A1"),
     repeat(41.37, "A4", 45.45)
   ])
-])
-
+], etude=True)
 

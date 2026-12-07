@@ -2,7 +2,7 @@
 
 # all pieces use the same, overly slow, source video
 def piano_lf(id, name, meter, tempo, tonic, sections):
-  piano(id, name, "brTGKq5fGkM", meter, tempo, tonic, sections, 1.5)
+  piano(id, name, "brTGKq5fGkM", meter, tempo, tonic, sections, 1.5, etude=True)
 
 piano_lf(1, "birthday-party", 2, 60, "40", [
   section("V", "party", [
@@ -219,7 +219,7 @@ piano_lf(27, "home-on-the-range", 3, 60, "45", [
   section("V", "home", [
     phrase(638.72, "home"),                # home, home on the range
     phrase(644.20, "the-deer"),            # the deer and the antelope play
-    repeat(650.44, "seldom"),              # where seldom is heard a discouraging word
+    repeat(650.44, "seldom"),                # where seldom is heard a discouraging word
     repeat(656.64, "skies", 661.85)        # and skies are not cloudy all day
   ])
 ])
@@ -233,7 +233,7 @@ piano_lf(28, "the-juggler", 4, 60, "40", [
   ])
 ])
 
-piano_lf(1029, "from-a-wigwam", 4, 60, "40", [
+piano_lf(29, "from-a-wigwam", 4, 60, "40", [ # 1
   section("V", "wigwam", [
     phrase(690.50, "1"),
     phrase(698.20, "2"),

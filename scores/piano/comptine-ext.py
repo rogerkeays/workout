@@ -1,7 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-# river sienne
-piano(3063, "comptine-ext", "NpWHUddBuiI", 4, 92, "44", [
+piano(63, "comptine-ext", "NpWHUddBuiI", 4, 92, "44", [ # 3 river sienne
   section("I", "bridge", [
     phrase(7.50, "I1"),
     phrase(10.61, "I2"),

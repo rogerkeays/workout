@@ -1,7 +1,7 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
 # bastien piano basics level 1
-piano(1034, "cops-and-robbers", "oWX3GmA6TwY", 4, 100, "40", [
+piano(34, "cops-and-robbers", "oWX3GmA6TwY", 4, 100, "40", [ # 1
   section("A", "A", [
     phrase(1.00, "A1"),
     phrase(5.70, "A2"),
@@ -20,5 +20,5 @@ piano(1034, "cops-and-robbers", "oWX3GmA6TwY", 4, 100, "40", [
     repeat(39.55, "A1"),
     repeat(44.24, "A3", 48.96)
   ])
-])
+], etude=True)
 

@@ -1,9 +1,9 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
 def pink_piano(id, name, meter, tempo, tonic, sections):
-  piano(id, name, "pink-piano", meter, tempo, tonic, sections, video=False)
+  piano(id, name, "pink-piano", meter, tempo, tonic, sections, video=False, etude=True)
 
-pink_piano(1064, "clap-your-hands", 4, 129, "", [
+pink_piano(64, "clap-your-hands", 4, 129, "", [ # 1
   section("I", "intro", [
     phrase(0.68, "cheer+"),  # if you're happy and you're here then you really aught to cheer
     phrase(4.41, "fun+")     # cause it's fun and you know it clap your hands
@@ -30,7 +30,7 @@ pink_piano(1064, "clap-your-hands", 4, 129, "", [
   ])
 ])
 
-pink_piano(1065, "happy-birthday", 4, 100, "", [
+pink_piano(65, "happy-birthday", 4, 100, "", [ # 1
   section("A", "kitchen", [
     phrase(60.31, "haappy"),  # happy birthday to you
     phrase(63.90, "happy+"),  # (haappy)
@@ -45,7 +45,7 @@ pink_piano(1065, "happy-birthday", 4, 100, "", [
   ])
 ])
 
-pink_piano(1066, "lightly-row", 3, 100, "", [
+pink_piano(66, "lightly-row", 3, 100, "", [ # 1
   section("A", "riverbank", [
     phrase(90.90, "flamingo"),  # lightly row, flamingo
     phrase(93.28, "river"),  # down the river we will go

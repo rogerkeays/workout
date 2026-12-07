@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-piano(2062, "bach-menuet", "akObhPYRId0", 3, 118, "40", [
+piano(62, "bach-menuet", "akObhPYRId0", 3, 118, "40", [ # 2
   section("A", "A1", [
     phrase(1.87, "P01"),
     phrase(4.83, "P02"),

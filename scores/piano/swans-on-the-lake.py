@@ -1,7 +1,7 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
 # john thompson grade 1
-piano(1038, "swans-on-the-lake", "ooYqqUTfW0Q", 4, 150, "40", [
+piano(38, "swans-on-the-lake", "ooYqqUTfW0Q", 4, 150, "40", [ # 1
   section("A", "A", [
     phrase(3.17, "P1"),
     phrase(7.98, "P2"),
