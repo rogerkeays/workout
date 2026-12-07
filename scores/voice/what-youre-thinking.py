@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-voice(2009, "what-youre-thinking", "nVl7g9b0oqk", 4, 158, "00", [ # lima-coast
+voice(2042, "what-youre-thinking", "nVl7g9b0oqk", 4, 158, "00", [ # lima-coast
 
   # park
   section("I", "park", [
@@ -59,7 +59,8 @@ voice(2009, "what-youre-thinking", "nVl7g9b0oqk", 4, 158, "00", [ # lima-coast
   section("M", "bedroom", [
     phrase(129.74, "morning"),              # and i would love you every morning
     repeat(134.42, "i-knew"),
-    phrase(137.42, "i--knew-oh"),           # if i~ knew, oh oh ~oh
+    repeat(137.42, "i--knew"),
+    phrase(139.66, "o-oh-o-oh"),            # oh oh ~oh
   ]),
 
   # stairs
