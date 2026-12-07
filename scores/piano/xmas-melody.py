@@ -60,7 +60,7 @@ piano(2061, "xmas-melody", "original-xm", 4, 139, "42", [
     phrase(109.86, "F1"),
     phrase(112.49, "F2"),
     phrase(115.13, "F3"),
-    phrase(118.11, "F4")
+    phrase(117.79, "F4")
   ]),
   section("F", "elevator", [
     repeat(120.48, "F1"),
