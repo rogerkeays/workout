@@ -39,7 +39,7 @@ voice(1009, "promesa", "8SB431YbGcU", 4, 105, "", [
   section("V", "forest", [
     repeat(107.98, "promesa"),
     phrase(112.49, "desnuda"),     # con el alma desnuda
-    phrase(117.02, "cadeza"),      # delirio de cabeza
+    phrase(117.02, "cabeza"),      # delirio de cabeza
     phrase(121.65, "dudas")        # que no tiene dudas
   ]),
   section("C", "aisle", [
