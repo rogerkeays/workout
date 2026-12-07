@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
-violin(2026, "gypsy-firelight", "JexClTGGV_s", 4, 135, "59", [ # gypsy-camp
+violin(26, "gypsy-firelight", "JexClTGGV_s", 4, 135, "59", [ # 2 gypsy-camp
   section("I", "intro", [
     phrase(174.31, "intro", skip=True)
   ]),

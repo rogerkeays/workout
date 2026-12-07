@@ -1,6 +1,6 @@
 # vim: foldmethod=marker foldmarker=violin_notes(,) foldtext=getline(v\:foldstart)
 
-violin(1059, "ponies", "coursera-76", 3, 95, "42", [ # art-class
+violin(59, "ponies", "coursera-76", 3, 95, "42", [ # 1 art-class
   section("A", "desk", [
     phrase(152.64, "girls", violin_notes("""
       1 0 L44= 32G0 3 li-
