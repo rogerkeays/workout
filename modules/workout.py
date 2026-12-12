@@ -431,7 +431,7 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
   # process sections
   for i in range(len(piece.sections)):
     section = piece.sections[i]
-    if not is_skipped(section):
+    if not is_skipped(section) and len(section.phrases) > 1:
 
       # create section practise bracket
       start = section.phrases[0].start
