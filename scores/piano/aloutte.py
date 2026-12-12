@@ -21,5 +21,5 @@ piano(33, "aloutte", "0sbafZdI8ko", 4, 100, "40", [ # 1
     repeat(29.26, "A1"),
     repeat(31.86, "A3", 34.82)
   ])
-], etude=True)
+], perform=False)
 

@@ -9,5 +9,5 @@ piano(40, "the-man-in-the-moon", "BOoRJh9ylbQ", 3, 145, "47", [ # 1
     phrase(16.10, "A4", [
     ], 22.63)
   ])
-], etude=True)
+], perform=False)
 

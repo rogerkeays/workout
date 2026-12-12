@@ -8,5 +8,5 @@ piano(30, "sleepy-john", "VslRvX0LRHg", 4, 73, "40", [ # 0
     phrase(15.05, "A3"),
     phrase(22.06, "A4", stop=29.80)
   ])
-], speed=1.5, etude=True)
+], speed=1.5, perform=False)
 

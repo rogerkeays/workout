@@ -7,5 +7,5 @@ piano(41, "the-chimes", "rL2ah2oG1vM", 4, 114, "40", [ # 0
     phrase(10.03, "P3"),
     phrase(15.42, "P4", [], 19.44)
   ])
-], etude=True)
+], perform=False)
 

@@ -10,5 +10,5 @@ piano(42, "the-cuckoo-clock", "_kcJA4fHtH0", 2, 76, "45", [ # 1
     phrase(13.42, "A5", [
     ], 20.80)
   ])
-], etude=True)
+], perform=False)
 

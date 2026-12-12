@@ -9,5 +9,5 @@ piano(37, "traffic-sign", "V4TEHzzzBmg", 4, 143, "40", [ # 1
     phrase(11.93, "A4", [
     ], 15.86)
   ])
-], etude=True)
+], perform=False)
 

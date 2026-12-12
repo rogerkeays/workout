@@ -14,5 +14,5 @@ piano(35, "when-the-saints", "4QBdVbc3Jz0", 4, 139, "40", [ # 1
     phrase(21.84, "B3"),
     phrase(26.51, "B4", [], 28.82)
   ])
-], etude=True)
+], perform=False)
 

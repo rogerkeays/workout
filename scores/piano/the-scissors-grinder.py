@@ -9,5 +9,5 @@ piano(39, "the-scissors-grinder", "Q-_VUJZ79GA", 3, 152, "40", [ # 1
     phrase(15.23, "A4", [
     ], 20.26)
   ])
-], etude=True)
+], perform=False)
 

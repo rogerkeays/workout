@@ -24,5 +24,5 @@ piano(36, "ode-to-joy", "yM8u7L2Jots", 4, 85, "40", [ # 1
     phrase(75.50, "O1"),
     repeat(82.34, "A3", 91.22)
   ]),
-], speed=1.5, etude=True)
+], speed=1.5, perform=False)
 

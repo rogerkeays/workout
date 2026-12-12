@@ -7,5 +7,5 @@ piano(45, "study-in-g-major", "pEK8h2zpaXQ", 4, 135, "40", [ # 1
     phrase(18.09, "P3"),
     phrase(21.69, "P4", stop=25.29)
   ])
-], etude=True)
+], perform=False)
 

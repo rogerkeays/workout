@@ -20,5 +20,5 @@ piano(34, "cops-and-robbers", "oWX3GmA6TwY", 4, 100, "40", [ # 1
     repeat(39.55, "A1"),
     repeat(44.24, "A3", 48.96)
   ])
-], etude=True)
+], perform=False)
 

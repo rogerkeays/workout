@@ -72,7 +72,7 @@ class Piece:
   sections: list[Section]
   speed: float
   video: bool
-  etude: bool
+  perform: bool
 
 
 # constructors
@@ -101,9 +101,9 @@ def phrase(start, label, notes=[], stop=0, skip=False):
   phrases[label] = p
   return p
 
-def piece(number, name, video_id, meter, tempo, tonic, sections, speed=1.0, video=True, etude=False):
+def piece(number, name, video_id, meter, tempo, tonic, sections, speed=1.0, video=True, perform=True):
   "construct and process a piece in one step)"
-  process_piece(Piece("workout", number, name, video_id, meter, tempo, tonic, sections, speed, video, etude), None, None, None, None)
+  process_piece(Piece("workout", number, name, video_id, meter, tempo, tonic, sections, speed, video, perform), None, None, None, None)
 
 def repeat(start, id, stop=0, skip=True):
   """
@@ -457,7 +457,7 @@ def process_piece(piece, defaults_function, phrase_function, transition_function
               f"{PHRASES_DIR}/00.{piece_num}{section_num}{phrase_num}.{phrase.label}")
 
   # make backing track
-  if not piece.etude:
+  if piece.perform:
     make_audio_bracket(piece,
         start = piece.sections[0].phrases[0].start,
         stop = piece.sections[-1].phrases[-1].stop,

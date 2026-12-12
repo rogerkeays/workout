@@ -20,5 +20,5 @@ piano(43, "the-popcorn-man", "eM2_GNjcAvU", 4, 70, "47", [ # 1
     repeat(37.64, "A1"),
     repeat(41.37, "A4", 45.45)
   ])
-], etude=True)
+], perform=False)
 

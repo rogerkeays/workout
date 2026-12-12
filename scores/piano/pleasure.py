@@ -61,5 +61,5 @@ piano(60, "pleasure", "H3KcdCkBtoo", 4, 92, "49", [ # 4 el capitan
     phrase(147.77, "phrase", [    # yes, i think i still can make it, alone
     ], 157.80)
   ])
-])
+], speed=0.9)
 

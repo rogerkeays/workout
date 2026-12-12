@@ -1,7 +1,7 @@
 # vim: foldmethod=marker foldmarker=notes(,) foldtext=getline(v\:foldstart)
 
 def pink_piano(id, name, meter, tempo, tonic, sections):
-  piano(id, name, "pink-piano", meter, tempo, tonic, sections, video=False, etude=True)
+  piano(id, name, "pink-piano", meter, tempo, tonic, sections, video=False, perform=False)
 
 pink_piano(64, "clap-your-hands", 4, 129, "", [ # 1
   section("I", "intro", [
