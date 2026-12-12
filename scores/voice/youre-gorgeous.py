@@ -57,22 +57,18 @@ voice(52, "youre-gorgeous", "NFhclaf8wlY", 4, 123, "", [ # 2
     repeat(147.54, "gorgeous"),
     repeat(151.76, "anything"),
     repeat(155.39, "gorgeous"),
-    phrase(159.51, "get-me-"), # (get-me drop through)
-    phrase(161.79, "through.."), # know you'll get me through
+    phrase(159.51, "get-me-"), # i know you'll get me, know you'll get me through
   ]),
   section("O", "dream", [
-    phrase(165.81, "through"), # (through..) // highest
-    phrase(169.69, "through."), # (through..) // higher
+    phrase(165.81, "through"), # know you'll get me through // highest
+    phrase(169.69, "through."), # (through) // higher
     repeat(173.57, "through"),
     repeat(177.42, "through.")
   ]),
   section("O", "dream", [
-    phrase(181.32, "through"),
-    phrase(185.20, "through."),
-    phrase(189.01, "get-me-"),
-    phrase(190.97, "through.")
-  ]),
-  section("o", "dream", [
+    repeat(181.32, "through"),
+    repeat(185.20, "through."),
+    phrase(189.01, "get-me^"),
     phrase(194.41, "get-me+", stop=201.98),  #  i (get-me- x2) (through..)
   ]),
 ])
